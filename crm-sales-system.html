@@ -64,7 +64,7 @@
           <div><dt>Role</dt><dd>Product design, full-stack development and deployment</dd></div>
           <div><dt>Type</dt><dd>Multi-tenant B2B web application</dd></div>
           <div><dt>Stack</dt><dd>Next.js · TypeScript · PostgreSQL · Prisma</dd></div>
-          <div><dt>Timeline</dt><dd>Oct 2026 – present · launched Nov 2026</dd></div>
+          <div><dt>Timeline</dt><dd>Oct 2026 – present · public demo live since Nov 2026</dd></div>
         </dl>
 
         <figure class="hero-shot">
@@ -304,12 +304,12 @@
       <div class="wrap">
         <div class="section-head">
           <div><div class="eyebrow">Development challenges</div><h2 id="challenges-title">Problems worth solving properly.</h2></div>
-          <p>A few of the harder problems from building and launching the platform, and how each was handled.</p>
+          <p>A few of the harder problems from building and deploying the platform, and how each was handled.</p>
         </div>
         <article class="challenge">
-          <div><div class="n">CHALLENGE 01</div><h3>Intermittent database timeouts after launch</h3></div>
+          <div><div class="n">CHALLENGE 01</div><h3>Intermittent database timeouts after going live</h3></div>
           <div class="cha-cols">
-            <div><h4>Problem</h4><p>Soon after launch, production logged occasional "query read timeout" errors, always right after a quiet period. Pages still rendered, but the cause was unclear.</p></div>
+            <div><h4>Problem</h4><p>Soon after the demo went live, production logged occasional "query read timeout" errors, always right after a quiet period. Pages still rendered, but the cause was unclear.</p></div>
             <div><h4>Approach</h4><p>Traced the message to the database driver's own timer, then built a local harness that suspends and resumes the server behind a network proxy to reproduce it reliably. Cause: a query still running when the serverless instance was frozen.</p></div>
             <div><h4>Outcome</h4><p>Each in-flight query now keeps the instance alive until it settles. The fix reproduced cleanly in the harness and is being monitored in production.</p></div>
           </div>
@@ -343,7 +343,7 @@
           <div class="cha-cols">
             <div><h4>Problem</h4><p>A portfolio demo should show every screen, form and setting, yet anonymous visitors must not change data, see each other's previews or reach real organizations.</p></div>
             <div><h4>Approach</h4><p>Each visitor gets an ordinary organization of their own, so the existing tenant checks isolate it. A database-backed read-only flag is enforced in every organization Server Action and again in the data-access layer; forms stay visible with disabled, explained buttons.</p></div>
-            <div><h4>Outcome</h4><p>In the production launch checks, all 87 forms submitted with their disabled buttons forced back on were refused, and two visitors could not open each other's sandbox.</p></div>
+            <div><h4>Outcome</h4><p>In the production deployment checks, all 87 forms submitted with their disabled buttons forced back on were refused, and two visitors could not open each other's sandbox.</p></div>
           </div>
         </article>
       </div>
