@@ -224,7 +224,7 @@ main { padding: 0 var(--g) 0 calc(var(--g) + var(--bw) + var(--gap)); position: 
 .pencil-zone .ticks li::before { background: var(--graphite); }
 .pencil-zone .spec dl { border-top-style: dashed; border-color: var(--graphite); }
 .pencil-zone .spec dl div { border-bottom-style: dashed; border-color: var(--graphite); }
-.journey { margin-top: clamp(28px, 4vw, 48px); position: relative; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px dashed var(--graphite); }
+.journey { margin-top: clamp(28px, 4vw, 48px); position: relative; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px dashed var(--graphite); }
 .journey li { list-style: none; padding: 16px 16px 0 0; position: relative; font-size: 15px; }
 .journey li::before { content: ""; position: absolute; left: 0; top: -9px; width: 2px; height: 16px; background: var(--graphite); }
 .journey li b { display: block; font: 700 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--graphite); }

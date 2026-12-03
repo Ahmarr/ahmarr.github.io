@@ -139,10 +139,10 @@
         <div class="shot">
           <p class="dim pencil"><i></i><span>Real screens · demo sandbox, fictional data</span><i></i></p>
           <figure>
-            <img src="assets/crm/crm-pipeline-960.webp" width="960" height="742" loading="lazy" alt="CRM deals board with Qualified, Proposal, Won and Lost columns, each showing its probability and per-currency totals, above a list of open tasks.">
-            <img class="phone" src="assets/crm/crm-mobile-deals-600.webp" width="600" height="1298" loading="lazy" alt="The CRM deals page on a phone-sized screen.">
+            <img src="assets/crm/crm-redesign-pipeline-960.webp" width="960" height="600" loading="lazy" alt="The redesigned CRM deals board: search and owner filters, open, won and lost totals per currency, and Qualified, Proposal, Won and Lost columns with deal cards.">
+            <img class="phone" src="assets/crm/crm-redesign-mobile-deals-600.webp" width="600" height="1298" loading="lazy" alt="The redesigned CRM deals page on a phone-sized screen.">
           </figure>
-          <figcaption style="margin-top:78px">Real screenshots of the application, taken in a demo sandbox with fictional companies and people. No customer data is shown.</figcaption>
+          <figcaption style="margin-top:78px">Real screenshots of the redesigned application, captured in December 2026 from the read-only demo with fictional companies and people. No customer data is shown.</figcaption>
         </div>
         <div class="spec">
           <span class="status wip">In development</span>
@@ -164,18 +164,23 @@
       <ol class="journey" aria-label="CRM development so far">
         <li><b>Oct 2026</b>Started building</li>
         <li><b>Nov 2026</b>Public read-only demo went live</li>
+        <li><b>Dec 2026</b>Redesigned interface deployed to production and the public demo</li>
         <li class="now"><b>Now</b>In active development</li>
       </ol>
 
       <article class="project flip" aria-labelledby="p-pm">
         <div class="shot">
-          <div class="blank"><p class="note">no screens yet.<br>nothing staged.</p></div>
+          <div class="blank"><p class="note">private demo.<br>no public screens yet.</p></div>
         </div>
         <div class="spec">
           <span class="status wip">In development</span>
           <h3 id="p-pm">Project Management SaaS</h3>
-          <p>Early stage: the architecture is planned and the project is set up. No product features yet, so there are no screens to show.</p>
-          <dl><div><dt>Stage</dt><dd>Architecture &amp; scaffold</dd></div><div><dt>Stack</dt><dd>Next.js · TypeScript (planned: PostgreSQL via Prisma)</dd></div></dl>
+          <p>A multi-tenant project-management app: role-based workspaces, projects and tasks with a status workflow, assignees and due dates, a dashboard, My Tasks, an inbox and an activity feed. It runs as a private demo with synthetic data and isn't open to real users yet.</p>
+          <ul class="ticks">
+            <li>Every query is scoped to the user's workspace, and PostgreSQL row-level security enforces the same rule.</li>
+            <li>Invitation-only sign-up, with database-backed rate limits.</li>
+          </ul>
+          <dl><div><dt>Stage</dt><dd>MVP · private demo, synthetic data</dd></div><div><dt>Stack</dt><dd>Next.js · TypeScript · PostgreSQL · Prisma · Better Auth</dd></div></dl>
         </div>
       </article>
     </div>
@@ -209,7 +214,7 @@
           <div><b>2022</b>Management studies begin</div>
           <div><b>2025</b>Marketing internship, then web development and personal projects</div>
           <div><b>2025–26</b>Operations role, J.P. Morgan Chase &amp; Co. via Teleperformance</div>
-          <div><b>2026</b>CRM demo live, still in development</div>
+          <div><b>2026</b>CRM redesign in production; project-management MVP in private demo</div>
         </div>
       </div>
       <div class="about-body">
