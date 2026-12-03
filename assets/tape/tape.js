@@ -122,7 +122,7 @@
   var CMD = {
     help: function () { print("whoami   who made this\nstatus   honest project count\nmeasure  how far you've pulled\nls       marks on the tape\nstack    what the CRM runs on\nmotto    the rule\nclear    wipe the screen\nexit     put it away"); },
     whoami: function () { print("Ahmar Ali Khan: independent developer & digital creator, Mumbai."); },
-    status: function () { print("completed       2  ZR Designs, Decor Furnishing\nin development  2  CRM & Sales Management System,\n                   Project Management SaaS\nexperiments     0\nplanned         2  pencilled in, not shown until real"); },
+    status: function () { print("completed       2  ZR Designs, Decor Furnishing\nin development  2  CRM & Sales Management System,\n                   Taskline (project management SaaS)\nexperiments     0\nplanned         2  pencilled in, not shown until real"); },
     measure: function () { print("tape out: " + fmt(ext) + " mm of " + fmt(len) + " mm (" + Math.round(ext / len * 100) + "%)\nreading:  " + marks[idx].s.dataset.mark + " " + marks[idx].s.dataset.short); },
     ls: function () { print(marks.map(function (m) { return m.s.dataset.mark + " " + m.s.dataset.short.toLowerCase().replace(/ /g, "-"); }).join("  ") + "\n(scroll to move. this terminal only reads.)"); },
     stack: function () { print("Next.js · TypeScript · PostgreSQL · Prisma"); },
